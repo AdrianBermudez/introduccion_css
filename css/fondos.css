@@ -1,0 +1,18 @@
+
+body{
+  background-color: rgb(158, 176, 211);
+}
+table{
+    background-color: rgb(224, 195, 195);
+    border-color: black;
+    
+}
+.table2{
+    background-color: darkolivegreen;
+    width: 100%;
+}
+footer{
+  background-color: darkslategrey;
+  color: white;
+
+}

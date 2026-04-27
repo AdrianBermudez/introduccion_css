@@ -1,0 +1,46 @@
+body{
+  background-color: rgb(158, 176, 211);
+}
+main{
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  text-align: justify;
+  width: 50%;
+}
+.table1{
+    border-radius:5px 5px 50px 50px #111 1px solid;
+    text-align: center;
+    width: 100%;
+    justify-content: center;
+}
+.tdb{
+    background-color: #333;
+    color: white;
+}
+.tdb1{
+    border-radius: 5px 5px 50px 50px;
+    background: #4c5753;
+    width: 200px;
+    height: 150px;
+    color: white;
+    text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+    width: 50%;
+    padding: 10px;
+}
+.tdb2{
+    box-shadow: 10px 10px 5px lightblue;
+    border-radius: 5px 5px 50px 50px;
+    background: #4c5753;
+    width: 200px;
+    height: 150px;
+    color: white;
+    width: 50%;
+    padding: 10px;
+}
+footer{
+  background-color: darkslategrey;
+  color: white;
+  position: ;
+
+}

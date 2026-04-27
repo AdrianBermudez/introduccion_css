@@ -1,0 +1,48 @@
+body{
+  background-color: rgb(158, 176, 211);
+}
+main{
+    display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  text-align: justify;
+  width: 60%;
+}
+p{
+    background-color: #333;
+    color: white;
+    width: 60%;
+}
+.tcolor{
+    display: flex;
+    width: 100%;
+}
+.tdc{
+    background-color: rgb(255, 99, 71);
+    color: white;
+    margin: 25px;
+    width: 40%;
+}
+.tdc2{
+    background-color: #ff6347;
+    color: white;
+    margin: 25px;
+    width: 40%;
+}
+.tdc3{
+    background-color: hsl(9, 100%, 64%);
+    color: white;
+    margin: 25px;
+    width: 40%;
+}
+.tdc4{
+    background-image: linear-gradient(to bottom, red, yellow);
+    color: white;
+    margin: 25px;
+    width: 40%;
+}
+footer{
+  background-color: darkslategrey;
+  color: white;
+
+}

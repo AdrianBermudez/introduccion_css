@@ -1,0 +1,36 @@
+body{
+  background-color: rgb(158, 176, 211);
+}
+main{
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  text-align: justify;
+  width: 50%;
+}
+.h2h{
+  padding: 5px;
+  outline-style: solid;
+  outline-color: rgb(86, 102, 86);
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+}
+img{
+  width: 30%;
+  height: 30%;
+}
+.estu{
+    border-color: #333 solid;
+}
+.imgbor{
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    border: 4px dashed green;
+}
+footer{
+  background-color: darkslategrey;
+  color: white;
+
+}

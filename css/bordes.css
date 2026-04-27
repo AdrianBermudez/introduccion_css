@@ -1,0 +1,112 @@
+body{
+  background-color: rgb(158, 176, 211);
+}
+.table1{
+  margin: 5px;
+  border: black 3px solid;
+  text-align: center;
+  align-content: center;
+  width: 90%;
+  justify-content: center;
+}
+.tdc{
+  color: darkolivegreen;
+  margin: 5px;
+  text-align: center;
+  padding: 5px;
+  background-color: tan;
+  width: 15%;
+}
+.tdd{
+  border: green 3px solid;
+  background-color: black;
+  color: white;
+  width: 15%;
+}
+.table2{
+  border: #111 solid 3px;
+  width: 90%;
+  margin: 10px;
+  justify-content: center;
+  height: 25px;
+  padding: 25px;
+}
+
+.linecon{
+  background-color: rgb(0, 0, 0);
+  border: green 6px solid;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.linegui{
+  background-color: black;
+  border: green 6px dashed;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.linepun{
+  background-color: black;
+  border: dotted green 6px;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.linedoble{
+  background-color: black;
+  border: double green 6px;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.efechun{
+  background-color: #111;
+  box-shadow: inset 3px 3px 5px green;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.efecele{
+  background-color: #e79c9c;
+  border: outset 3px 3px 5px green;
+  margin: 10px;
+  width: 15%;
+  height: 25px;
+  padding: 25px;
+}
+.table3{
+  text-align: center;
+}
+.redondo{
+  border-radius: 25px;
+  background-color: hsl(85, 21%, 67%);
+  padding: 20px;
+  width: 200px;
+  height: 150px;
+  padding:  25px;
+}
+.esquina{
+  border-radius: 15px 50px 30px 5px;
+  background: hsl(85, 21%, 67%);
+  width: 200px;
+  height: 150px;
+  padding:  25px;
+}
+.extremo{
+  border-radius: 15px 50px;
+  background: hsl(85, 21%, 67%);
+  width: 200px;
+  height: 150px;
+  padding:  25px;
+}
+footer{
+  background-color: darkslategrey;
+  color: white;
+
+}
